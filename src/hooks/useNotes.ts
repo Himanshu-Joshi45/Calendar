@@ -10,7 +10,7 @@ export const useNotes = () => {
   useEffect(() => {
     const storedNotes = localStorage.getItem(STORAGE_KEY);
     if (storedNotes) {
-      try {a
+      try {
         setNotes(JSON.parse(storedNotes));
       } catch {
         setNotes([]);
