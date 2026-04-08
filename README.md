@@ -86,7 +86,13 @@ src/
 ## 📌 Submission
 
 * 🔗 GitHub Repo: *https://github.com/Himanshu-Joshi45/Calendar*
-* 🎥 Video Demo: *Add your link*
-* 🌐 Live Demo: *Add your link*
+* 🎥 Video Demo: *https://drive.google.com/drive/folders/1T4tJRUlevwBfzKpdXjgw-ijp6ZiH12LP?usp=sharing*
+* 🌐 Live Demo: *https://calendar-gm33.vercel.app/*
 
+---
 
+## 👨‍💻 Developer
+
+Himanshu Joshi
+- [GitHub](https://github.com/Himanshu-Joshi45)
+- ---
